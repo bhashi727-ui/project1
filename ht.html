@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turbo Motors | Premium Car Dealership</title>
+    <style>
+        /* Basic styling to make the layout look decent */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background: #1a1a1a; color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; margin-left: 20px; text-decoration: none; font-weight: bold; }
+        .hero { background: #333; color: white; padding: 60px 20px; text-align: center; }
+        .hero button { background: #e50914; color: white; border: none; padding: 10px 20px; font-size: 16px; cursor: pointer; }
+        .inventory { display: flex; justify-content: center; gap: 20px; padding: 40px; flex-wrap: wrap; }
+        .car-card { background: white; border: 1px solid #ddd; border-radius: 8px; width: 300px; padding: 15px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .car-card img { width: 100%; height: auto; border-radius: 5px; }
+        .contact-section { background: #ddd; padding: 40px; text-align: center; }
+        form { display: inline-block; text-align: left; background: white; padding: 20px; border-radius: 8px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; }
+        .form-group input, .form-group textarea { width: 250px; padding: 8px; }
+        footer { background: #1a1a1a; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">
+            <h1>🚗 TurboMotors</h1>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#inventory">Inventory</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Hero Showcase Section -->
+    <section class="hero" id="home">
+        <h2>Find Your Dream Ride Today</h2>
+        <p>Explore the best deals on premium luxury and sport vehicles.</p>
+        <button onclick="document.getElementById('inventory').scrollIntoView();">Browse Cars</button>
+    </section>
+
+    <!-- Car Inventory Section -->
+    <h2 style="text-align:center; margin-top: 40px;">Featured Inventory</h2>
+    <section class="inventory" id="inventory">
+        
+        <!-- Car Card 1 -->
+        <div class="car-card">
+            <img src="https://unsplash.com" alt="Sport Sedan">
+            <h3>Apex Sport Sedan</h3>
+            <p>Year: 2026 | Mileage: 5,000 miles</p>
+            <p><strong>Price: $45,000</strong></p>
+            <button>View Details</button>
+        </div>
+
+        <!-- Car Card 2 -->
+        <div class="car-card">
+            <img src="https://unsplash.com" alt="Luxury SUV">
+            <h3>Summit Luxury SUV</h3>
+            <p>Year: 2025 | Mileage: 12,000 miles</p>
+            <p><strong>Price: $62,500</strong></p>
+            <button>View Details</button>
+        </div>
+
+        <!-- Car Card 3 -->
+        <div class="car-card">
+            <img src="https://unsplash.com" alt="Electric Coupe">
+            <h3>Volt Electric Coupe</h3>
+            <p>Year: 2026 | Mileage: 1,200 miles</p>
+            <p><strong>Price: $58,000</strong></p>
+            <button>View Details</button>
+        </div>
+
+    </section>
+
+    <!-- Inquiry & Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2>Inquire About a Vehicle</h2>
+        <p>Leave your details and our team will reach out to you within 24 hours.</p>
+        
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="car-model">Interested Car:</label>
+                <input type="text" id="car-model" name="car-model" placeholder="e.g., Volt Electric Coupe">
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" style="background: #1a1a1a; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; width: 100%;">Submit Inquiry</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Turbo Motors Dealership. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
